@@ -83,7 +83,7 @@
     <div class="container">
         <section id="accueil">
             <h2>Bienvenue chez Essence Humaine</h2>
-            <p>Nous réparons tout ce qui roule ou tourne : vélos, motoculture, groupes électrogènes, bétonnières, etc.</p>
+            <p>je répare tout ce qui roule ou tourne et qui n'est pas autoportée : vélos, motoculture, groupes électrogènes, bétonnières, etc, je vousn propose aussi un service de magasins avec la vente de piéces d'usure mais aussi des accessoires style casque, gant ....</p>
         </section>
         <section id="services" class="services">
             <div class="service-card">
@@ -91,8 +91,7 @@
                 <div class="partenaire">
                     <p>Diagnostic officiel <strong>Bosch</strong></p>
                     <!-- Remplace le lien ci-dessous par le logo Bosch si tu l'as -->
-                    <img src="https://via.placeholder.com/100x50?text=Bosch" alt="Partenaire Bosch">
-                </div>
+                     </div>
                 <p>Diagnostic, réparation et entretien de vélos électriques (moteurs Bosch et autres marques).</p>
             </div>
             <div class="service-card">
